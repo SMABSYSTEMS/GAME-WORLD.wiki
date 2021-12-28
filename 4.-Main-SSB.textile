@@ -12,7 +12,8 @@ Main: Corrin (2)
 Second-Main: Cloud (3)
 
 *Super Smash Bros. Ultimate:*
-Main: Byleth (2), Pyra and Mythra (1), Corrin (2)
+Main: Byleth (2)
+Second-Main: Pyra and Mythra (1), Corrin (2)
 Optional-Main: Ike (2)
 
 *Who I Like to Play With (My Personal Ranking, NOT a Tier List):*
