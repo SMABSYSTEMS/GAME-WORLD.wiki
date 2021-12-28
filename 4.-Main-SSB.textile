@@ -10,8 +10,8 @@ Main: Corrin (Alt 2)
 Second-Main: Cloud (Alt 3)
 
 *Super Smash Bros. Ultimate:*
-Main: Corrin (Alt 2), Byleth (Alt 2), Pyra and Mythra (Alt 1)
-Optional-Main: Ridley (Alt 1)
+Main: Byleth (Alt 2), Pyra and Mythra (Alt 1), Corrin (Alt 2)
+Optional-Main: Ike (Alt 2)
 
 *I ONLY PLAY SWORDIES ;P*
 
